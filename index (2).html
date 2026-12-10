@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>NEW WATER — Budoucnost v lahvi</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#20283b;font-family:Helvetica Neue,Arial,sans-serif;background:#f5f4fa}header{position:fixed;z-index:10;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:22px 5%;background:#f8f8fcdd;backdrop-filter:blur(16px)}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #456c9c;outline-offset:6px}.brand{letter-spacing:.25em;font-size:20px}nav{display:flex;gap:25px;font-size:11px;letter-spacing:.12em}section{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden;padding:100px 7% 65px;gap:5%;isolation:isolate;scroll-margin-top:0}.hero{background:radial-gradient(ellipse at 10% 70%,#fff0e4,transparent 65%),linear-gradient(120deg,#f9f7fc,#b7c8e5)}.visual{position:relative;height:min(78vh,850px);overflow:hidden;border-radius:48% 48% 5px 5px / 8% 8% 5px 5px;mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 92%,transparent);}.visual img{width:100%;height:115%;object-fit:cover;position:absolute;top:-7.5%;will-change:transform}.hero .visual{height:min(75vh,800px);mask-image:linear-gradient(to right,transparent,#000 10%,#000 92%,transparent);border-radius:0}.copy{z-index:1;max-width:620px}.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;margin-bottom:24px}h1,h2{font-weight:300;letter-spacing:.14em;line-height:1.13;margin:0 0 25px;font-size:clamp(35px,4.2vw,75px)}h2{font-size:clamp(27px,3.5vw,60px)}p{font-size:clamp(16px,1.3vw,21px);line-height:1.7;margin:15px 0}.cta{display:inline-block;border:1px solid currentColor;border-radius:40px;padding:14px 28px;margin-top:24px}.cta:hover{background:#ffffff80}.radiance{background:linear-gradient(115deg,#f4d8bb,#fcf8f3 60%,#e6e5f1)}.distilligence{background:linear-gradient(115deg,#f5f8fc,#b5cce6)}.fusion{background:radial-gradient(ellipse at 10% 20%,#c9c5e9,transparent 70%),#faf9ff}.radiance .copy,.fusion .copy{grid-column:2;grid-row:1}.radiance .visual,.fusion .visual{grid-column:1;grid-row:1}.claim{font-size:clamp(21px,2.2vw,36px);font-weight:300;line-height:1.3;margin-top:35px}.features{display:flex;gap:18px;margin-top:35px;flex-wrap:wrap}.features span{font-size:11px;letter-spacing:.1em;border-top:1px solid #7d8495;padding-top:12px}.note{font-size:12px;line-height:1.5;color:#535d70}footer{text-align:center;padding:90px 8%;background:#e8e9f4}footer p{max-width:760px;margin:20px auto}.progress{position:fixed;top:0;left:0;height:2px;background:#a18a69;z-index:20;width:0} @media(max-width:760px){header{padding:15px 4%;flex-wrap:wrap;gap:12px}.brand{font-size:16px}nav{gap:12px;font-size:9px}section{grid-template-columns:1fr;padding:110px 7% 45px;gap:25px;min-height:auto}.visual,.hero .visual{height:60vh}.radiance .copy,.fusion .copy,.radiance .visual,.fusion .visual{grid-column:auto;grid-row:auto}.copy{max-width:none}h1{font-size:40px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.visual img{transform:none!important}}
+
+/* Seamless, stationary product scenes */
+section{gap:0;min-height:100svh;padding:110px 8% 85px;overflow:hidden;grid-template-columns:1fr 1fr}.visual,.hero .visual{position:absolute;inset:0 0 0 auto;width:64%;height:100%;border-radius:0;overflow:hidden;z-index:-1;mask-image:linear-gradient(to right,transparent 0%,#000 34%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 34%,#000 92%,transparent 100%)}.visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;will-change:auto;transform:none}.radiance .visual,.fusion .visual{inset:0 auto 0 0;mask-image:linear-gradient(to right,transparent 0%,#000 10%,#000 62%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 10%,#000 62%,transparent 100%)}.copy{position:relative;max-width:560px}.radiance .copy,.fusion .copy{padding-left:6%}.hero .copy,.distilligence .copy{padding-right:5%}.hero{background:linear-gradient(115deg,#fcf8f6,#e1e4f2)}.radiance{background:linear-gradient(110deg,#e7d9d2,#faf4ef 65%,#f4f1f8)}.distilligence{background:linear-gradient(110deg,#f1f5fb,#c2d4e9)}.fusion{background:linear-gradient(110deg,#d9d7ed,#faf9ff 70%)}section:after{content:'';position:absolute;inset:auto 0 0;height:65px;background:linear-gradient(transparent,#f4f2f8);pointer-events:none;z-index:-1}section:before{content:'';position:absolute;inset:0 0 auto;height:65px;background:linear-gradient(#f4f2f8,transparent);pointer-events:none;z-index:0}.hero:before{display:none}footer p{max-width:850px}footer{background:linear-gradient(#f4f2f8,#e8e9f4)}@media(max-width:760px){section{display:flex;flex-direction:column;align-items:stretch;padding:105px 7% 45px;gap:0;min-height:auto}.visual,.hero .visual,.radiance .visual,.fusion .visual{position:relative;inset:auto;width:114%;margin:0 -7%;height:65vh;order:-1;mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 80%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 80%,transparent)}.hero .visual{order:0;height:52vh}.copy,.radiance .copy,.fusion .copy,.hero .copy,.distilligence .copy{padding:0;max-width:none}.visual img{object-fit:contain}.hero .visual img{object-fit:cover}h2{overflow-wrap:anywhere}}
+/* Preserve the entire product photograph at every viewport. */
+.visual img{object-fit:contain;object-position:center;}
+.visual,.hero .visual,.radiance .visual,.fusion .visual{mask-image:none;-webkit-mask-image:none;}
+.visual img{mask-image:linear-gradient(to right,transparent 0%,black 12%,black 88%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,black 12%,black 88%,transparent 100%);}
+@media(min-width:761px){.visual,.hero .visual{width:53%;inset:0 0 0 auto}.radiance .visual,.fusion .visual{inset:0 auto 0 0}.visual img{padding:35px 0;}}
+@media(max-width:900px){
+header{position:sticky;top:0;padding:14px 5%;gap:12px;flex-direction:column;align-items:center}nav{justify-content:center;gap:clamp(10px,4vw,25px);font-size:10px}.brand{font-size:17px}
+section{display:flex;flex-direction:column;align-items:stretch;padding:0 0 44px;min-height:0;gap:0;scroll-margin-top:85px;overflow:hidden}
+section:before,section:after{display:none!important}
+.visual,.hero .visual,.radiance .visual,.fusion .visual{position:relative;inset:auto;width:100%;height:auto;margin:0;order:-1;z-index:0;mask-image:none;-webkit-mask-image:none;overflow:visible}
+.visual img,.hero .visual img{display:block;position:relative;inset:auto;width:100%;height:auto;max-height:76svh;object-fit:contain;padding:0;mask-image:none;-webkit-mask-image:none}
+.hero .visual{order:0;margin-top:24px}.hero .copy{padding-top:35px!important}
+.copy,.radiance .copy,.fusion .copy,.hero .copy,.distilligence .copy{padding:30px 7% 0;max-width:none;z-index:1}
+.hero{background:#e5e5f1}.radiance{background:#f3e7dd}.distilligence{background:#e1eaf4}.fusion{background:#e5e2f2}
+h1{font-size:clamp(30px,8vw,48px)}h2{font-size:clamp(23px,6.1vw,42px);letter-spacing:.1em;overflow-wrap:normal}.eyebrow{margin-bottom:16px}p{line-height:1.6}.features{margin-top:24px}footer{padding:55px 7%}footer h2{overflow-wrap:normal}
+}
+
+/* Equal displayed widths for all three product photographs; preserve full image. */
+@media(min-width:901px){section:not(.hero) .visual{display:flex;align-items:center;justify-content:center;}section:not(.hero) .visual img{position:relative;inset:auto;width:min(100%, 42svh);height:auto;max-height:none;padding:0;object-fit:contain;}}
+@media(max-width:900px){section:not(.hero) .visual img{width:100%;height:auto;max-height:none;object-fit:contain;}}
+
+/* Desktop only: edge-aligned product scenes, fade towards the copy. */
+@media(min-width:901px){
+ section:not(.hero){min-height:max(100svh, calc(48vw * 1.63 + 70px));}
+ section:not(.hero) .visual{width:53%;align-items:center;justify-content:flex-end;}
+ section.radiance .visual,section.fusion .visual{justify-content:flex-start;}
+ section:not(.hero) .visual img{width: min(100%,48vw);height:auto;max-height:none;flex:none;object-fit:contain;mask-image:linear-gradient(to left,#000 0%,#000 65%,transparent 100%);-webkit-mask-image:linear-gradient(to left,#000 0%,#000 65%,transparent 100%);}
+ section.radiance .visual img,section.fusion .visual img{mask-image:linear-gradient(to right,#000 0%,#000 65%,transparent 100%);-webkit-mask-image:linear-gradient(to right,#000 0%,#000 65%,transparent 100%);}
+}
+
+/* V6: flush left desktop scenes and full-bleed mobile hero. */
+@media(min-width:901px){
+ section.radiance .visual,section.fusion .visual{grid-column:auto;grid-row:auto;left:0;right:auto;margin:0;padding:0;justify-content:flex-start;}
+ section.radiance .visual img,section.fusion .visual img{margin:0;padding:0;object-position:left center;}
+}
+@media(max-width:900px){
+ .hero .visual{width:100%;max-width:none;margin:24px 0 0;padding:0;align-self:stretch;}
+ .hero .visual img{width:100%;max-width:none;height:auto;max-height:none;object-fit:contain;margin:0;padding:0;}
+}
+
+/* V8: contiguous desktop product panels, without vertical spacers. */
+@media(min-width:901px){
+ main section:not(.hero){min-height:0;padding:0;grid-template-columns:48% 52%;align-items:center;gap:0;}
+ main section.distilligence{grid-template-columns:52% 48%;}
+ main section:not(.hero) .visual{position:relative;inset:auto;width:100%;height:auto;align-self:stretch;grid-column:2;grid-row:1;z-index:0;display:flex;align-items:center;margin:0;padding:0;}
+ main section.radiance .visual,main section.fusion .visual{grid-column:1;grid-row:1;}
+ main section:not(.hero) .visual img{width:100%;height:auto;display:block;margin:0;padding:0;}
+ main section:not(.hero) .copy{grid-column:1;grid-row:1;padding:40px 8vw;max-width:none;}
+ main section.radiance .copy,main section.fusion .copy{grid-column:2;}
+ main section:not(.hero):before,main section:not(.hero):after{display:none;}
+ main section:not(.hero){scroll-margin-top:72px;}
+}
+
+/* V9: compact hero, directly adjoining the first product. */
+@media(min-width:901px){
+ main .hero{min-height:0;padding:72px 0 0;grid-template-columns:47% 53%;gap:0;align-items:center;}
+ main .hero .copy{grid-column:1;grid-row:1;padding:32px 3vw 32px 8vw;max-width:none;}
+ main .hero .visual{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;height:auto;align-self:stretch;display:flex;align-items:center;z-index:0;}
+ main .hero .visual img{position:relative;inset:auto;display:block;width:100%;height:auto;padding:0;object-fit:contain;}
+ main .hero:after{display:none;}
+}
+</style></head><body><div class="progress"></div><header><a class="brand" href="#home">NEW WATER</a><nav aria-label="Kolekce"><a href="#radiance">RADIANCE</a><a href="#distilligence">DISTILLIGENCE</a><a href="#fusion">FUSION</a></nav></header><main>
+<section class="hero" id="home"><div class="copy"><div class="eyebrow">Industriální kondenzovaná voda · spekulativní koncept</div><h1>BUDOUCNOST<br/>V LAHVI.</h1><p>Nebojuji s novým světem, plavu s proudem.<br/>Hledám zdroje tam, kde by je jiní nehledali.<br/>Co je přehlíženo, je často tím nejlepším.<br/>Jsem nová voda. Čistá. S dotekem technologie.</p><a class="cta" href="#radiance">Ochutnej mě   →</a></div><div class="visual"><img alt="Tři lahve kolekce NEW WATER" src="hero.webp"/></div></section>
+<section class="radiance" id="radiance"><div class="copy"><div class="eyebrow">01 — Voda z energie</div><h2>RADIANCE</h2><p>Zrodila jsem se tam, kde se hmota proměňuje v energii. Jsem průzračná voda, získávaná kondenzací z chladicích věží jaderných elektráren.</p><p>Můj jedinečný charakter podtrhuje harmonická kombinace stopového množství cesia, radonu a plutonia.</p><p class="claim">Jsem tu pro tvůj zářivý den.</p><div class="features"><span>JADERNÝ PŮVOD</span><span>Cs · Rn · Pu</span><span>THE ESSENCE OF ENERGY</span></div></div><div class="visual"><img alt="Radiance, zlatavá lahev před chladicími věžemi" src="radiance.webp"/></div></section>
+<section class="distilligence" id="distilligence"><div class="copy"><div class="eyebrow">02 — Voda z dat</div><h2>DISTILLIGENCE</h2><p>Zrodila jsem se ve světě, který nikdy nepřestává přemýšlet. Jsem voda získávaná kondenzací ze stěn a střech datových center. Zatímco stroje zpracovávají vaše otázky, já nacházím novou cestu k životu.</p><p>Mám jemný buket po mikroplastech, částečkách prachu a v zapadajícím slunci se ve mně mohou třpytit drobné úlomky kovu.</p><p class="claim">Umělá inteligence. Přirozená žízeň.</p><div class="features"><span>DIGITÁLNÍ PŮVOD</span><span>CHLAZENÁ INTELIGENCE</span></div></div><div class="visual"><img alt="Stříbrná lahev Distilligence před datovým centrem" src="distilligence.webp"/></div></section>
+<section class="fusion" id="fusion"><div class="copy"><div class="eyebrow">03 — Spojení technologií</div><h2>FUSION</h2><p>Zrodila jsem se spojením energie, která pohání civilizaci, a inteligence, která utváří její budoucnost. Dva technologické zdroje. Jediná výjimečná voda.</p><p>Ochutnej mě a načerpej to nejlepší z obou světů.</p><p class="claim">Where intelligence meets energy.</p><div class="features"><span>DVOJÍ PŮVOD</span><span>INDUSTRIAL BLEND</span></div></div><div class="visual"><img alt="Průzračná lahev Fusion" src="fusion.webp"/></div></section></main><footer><div class="eyebrow">NEW WATER — THE FUTURE, BOTTLED.</div><h2>Pokrok. Za jakou cenu?</h2><p>NEW WATER je spekulativní designový artefakt, který otevírá otázku vztahu technologického pokroku, spotřeby přírodních zdrojů a budoucnosti vody. Co se s námi stane, když naším prioritním cílem nebude voda pro člověka a přírodu, ale pro datová centra a elektrárny, které budou pohánět jejich provoz? Co zbyde pro nás? Bude tu voda pro obyčejného člověka? Pro srnku v lese? Nebo bude jen pro ty, kdo si ji zaplatí? A i když si ji zaplatí, v jaké kvalitě bude?</p><p class="note">Produkty i marketingová tvrzení jsou fiktivní. Průmyslový kondenzát není automaticky pitný, sterilní ani radioaktivní. Nejde o nabídku skutečných nápojů.</p><a class="cta" href="#home">Zpět na začátek ↑</a></footer><script>const bar=document.querySelector('.progress');function update(){bar.style.width=(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)+'%'}addEventListener('scroll',update,{passive:true});addEventListener('resize',update);update();</script></body></html>
