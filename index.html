@@ -43,6 +43,28 @@ h1{font-size:clamp(30px,8vw,48px)}h2{font-size:clamp(23px,6.1vw,42px);letter-spa
  .hero .visual{width:100%;max-width:none;margin:24px 0 0;padding:0;align-self:stretch;}
  .hero .visual img{width:100%;max-width:none;height:auto;max-height:none;object-fit:contain;margin:0;padding:0;}
 }
+
+/* V8: contiguous desktop product panels, without vertical spacers. */
+@media(min-width:901px){
+ main section:not(.hero){min-height:0;padding:0;grid-template-columns:48% 52%;align-items:center;gap:0;}
+ main section.distilligence{grid-template-columns:52% 48%;}
+ main section:not(.hero) .visual{position:relative;inset:auto;width:100%;height:auto;align-self:stretch;grid-column:2;grid-row:1;z-index:0;display:flex;align-items:center;margin:0;padding:0;}
+ main section.radiance .visual,main section.fusion .visual{grid-column:1;grid-row:1;}
+ main section:not(.hero) .visual img{width:100%;height:auto;display:block;margin:0;padding:0;}
+ main section:not(.hero) .copy{grid-column:1;grid-row:1;padding:40px 8vw;max-width:none;}
+ main section.radiance .copy,main section.fusion .copy{grid-column:2;}
+ main section:not(.hero):before,main section:not(.hero):after{display:none;}
+ main section:not(.hero){scroll-margin-top:72px;}
+}
+
+/* V9: compact hero, directly adjoining the first product. */
+@media(min-width:901px){
+ main .hero{min-height:0;padding:72px 0 0;grid-template-columns:47% 53%;gap:0;align-items:center;}
+ main .hero .copy{grid-column:1;grid-row:1;padding:32px 3vw 32px 8vw;max-width:none;}
+ main .hero .visual{position:relative;inset:auto;grid-column:2;grid-row:1;width:100%;height:auto;align-self:stretch;display:flex;align-items:center;z-index:0;}
+ main .hero .visual img{position:relative;inset:auto;display:block;width:100%;height:auto;padding:0;object-fit:contain;}
+ main .hero:after{display:none;}
+}
 </style></head><body><div class="progress"></div><header><a class="brand" href="#home">NEW WATER</a><nav aria-label="Kolekce"><a href="#radiance">RADIANCE</a><a href="#distilligence">DISTILLIGENCE</a><a href="#fusion">FUSION</a></nav></header><main>
 <section class="hero" id="home"><div class="copy"><div class="eyebrow">Industriální kondenzovaná voda · spekulativní koncept</div><h1>BUDOUCNOST<br/>V LAHVI.</h1><p>Nebojuji s novým světem, plavu s proudem.<br/>Hledám zdroje tam, kde by je jiní nehledali.<br/>Co je přehlíženo, je často tím nejlepším.<br/>Jsem nová voda. Čistá. S dotekem technologie.</p><a class="cta" href="#radiance">Ochutnej mě   →</a></div><div class="visual"><img alt="Tři lahve kolekce NEW WATER" src="hero.webp"/></div></section>
 <section class="radiance" id="radiance"><div class="copy"><div class="eyebrow">01 — Voda z energie</div><h2>RADIANCE</h2><p>Zrodila jsem se tam, kde se hmota proměňuje v energii. Jsem průzračná voda, získávaná kondenzací z chladicích věží jaderných elektráren.</p><p>Můj jedinečný charakter podtrhuje harmonická kombinace stopového množství cesia, radonu a plutonia.</p><p class="claim">Jsem tu pro tvůj zářivý den.</p><div class="features"><span>JADERNÝ PŮVOD</span><span>Cs · Rn · Pu</span><span>THE ESSENCE OF ENERGY</span></div></div><div class="visual"><img alt="Radiance, zlatavá lahev před chladicími věžemi" src="radiance.webp"/></div></section>
